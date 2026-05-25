@@ -1,0 +1,7 @@
+{
+  "name": "appcuaca",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
